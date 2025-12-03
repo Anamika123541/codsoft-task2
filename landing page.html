@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Anamika - Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    body{
+      background: #fff6fb;
+    }
+
+    /* HEADER */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background: #a0591a;
+      color: white;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header nav a {
+      color: white;
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    header nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* HERO SECTION */
+    .hero {
+      min-height: 90vh;
+      background: linear-gradient(to right, #ffe6f2, #e6f0ff);
+      color: #333;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 30px;
+    }
+
+    .hero-content{
+      display: flex;
+      align-items: center;
+      gap: 40px;
+      max-width: 1000px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .hero img{
+      width: 260px;
+      height: 320px;
+      object-fit: cover;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    .hero-text{
+      max-width: 500px;
+    }
+
+    .hero h1{
+      font-size: 42px;
+      color: #39c417;
+      margin-bottom: 10px;
+    }
+
+    .hero p{
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    .hero button {
+      margin-top: 20px;
+      padding: 12px 25px;
+      background: #1fa9d7;
+      color: white;
+      border: none;
+      cursor: pointer;
+      border-radius: 20px;
+    }
+
+    .hero button:hover {
+      background: black;
+    }
+
+    /* SECTIONS */
+    section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    h2{
+      color:#6a5acd;
+      margin-bottom:15px;
+    }
+
+    /* ABOUT */
+    .about {
+      background: #f5f5ff;
+    }
+
+    /* SKILLS */
+    .skills{
+      display:flex;
+      justify-content:center;
+      flex-wrap:wrap;
+      gap:15px;
+      margin-top:20px;
+    }
+
+    .skill{
+      background:white;
+      padding:10px 20px;
+      border-radius:20px;
+      box-shadow:0 3px 10px rgba(0,0,0,0.1);
+    }
+
+    /* PROJECTS */
+    .projects .cards {
+      display: flex;
+      justify-content: center;
+      margin-top: 20px;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      width: 250px;
+      box-shadow: 0 0 10px #ccc;
+      border-radius: 15px;
+      transition: 0.3s;
+    }
+
+    .card:hover{
+      transform: translateY(-8px);
+      background: #f0ebff;
+    }
+
+    /* CONTACT */
+    .contact {
+      background: #fff0f7;
+    }
+
+    .contact p{
+      font-size:18px;
+      margin:10px 0;
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #6a5acd;
+      color: white;
+    }
+
+    @media(max-width:768px){
+      .hero-content{
+        flex-direction:column;
+        text-align:center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo"><b>Anamika</b></div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <img src="C:\Users\Aami\Documents\Anamika C.jpg">
+
+      <div class="hero-text">
+        <h1>Hi, I'm Anamika</h1>
+        <p>
+          BCS Computer Science student at Govt. Victoria College.
+          My goal is to become a full stack developer and build
+          creative, real-world web applications.
+        </p>
+        <button onclick="location.href='#about'">Explore More</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      I am a passionate Computer Science student who loves coding, designing,
+      and solving problems. I am constantly learning new technologies and
+      improving my development skills.
+    </p>
+
+    <h3 style="margin-top:20px; color:#6a5acd;">My Skills</h3>
+
+    <div class="skills">
+      <div class="skill">Java</div>
+      <div class="skill">C++</div>
+      <div class="skill">Python</div>
+      <div class="skill">HTML</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">CSS</div>
+    </div>
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section id="projects" class="projects">
+    <h2>My Projects</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Basic Calculator</h3>
+        <p>A simple calculator made using HTML, CSS and JavaScript.</p>
+      </div>
+
+      <div class="card">
+        <h3>Portfolio Website</h3>
+        <p>A personal website to showcase skills and achievements.</p>
+      </div>
+       <div class="card">
+        <h3>Password Generator</h3>
+        <p>Generates strong and secure random passwords.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <p><b>Email:</b> aamianagha52@gmail.com</p>
+    <p><b>Phone:</b> 346788995</p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 | Designed by Anamika</p>
+  </footer>
+
+</body>
+</html>
